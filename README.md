@@ -7,10 +7,10 @@ https://campus-lost-found-4yt7.onrender.com
 
 A web application for recording, searching and claiming lost and found items on campus. It has a browser front end, a Node.js/Express back end and a MongoDB database, and supports full CRUD (Create, Read, Update, Delete) on every collection.
 
-- **Student:** YOUR FULL NAME
-- **Registration number:** YOUR REG NO
-- **Course / Unit:** YOUR COURSE
-- **Live project:** PASTE YOUR RENDER LINK HERE (e.g. https://campus-lost-found.onrender.com)
+- **Student:** BUYINZA JOSHUA MUTEBI
+- **Registration number:** 25/BIT/BU/R/0017
+- **Course / Unit:** Bachelors of Information Technology
+- **Live project:** (https://campus-lost-found-4yt7.onrender.com)
 - **Repository:** https://github.com/buyinzajoshua31-byte/campus-lost-found
 
 > The live site runs on a free hosting plan that sleeps when idle. The first visit after a quiet period can take up to a minute to load.
